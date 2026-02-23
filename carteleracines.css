@@ -1,0 +1,105 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo general */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #111;
+    color: white;
+    padding: 20px;
+}
+
+/* Centrar el título */
+header h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Navegación */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f39c12;
+}
+
+/* MAIN */
+main {
+    padding: 20px;
+}
+
+/* Secciones */
+section {
+    margin-bottom: 40px;
+}
+
+/* Artículos */
+article {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+article img {
+    display: block;
+    margin: 10px 0;
+    max-width: 100%;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+thead {
+    background-color: #333;
+    color: white;
+}
+
+/* Aside */
+aside {
+    background-color: #fff3cd;
+    padding: 15px;
+    margin: 20px 0;
+    border-left: 5px solid #f39c12;
+}
+
+/* FOOTER */
+footer {
+    background-color: #111;
+    color: white;
+    padding: 20px;
+    text-align: center; /* Centra el footer */
+}
